@@ -1,0 +1,103 @@
+# in process
+
+colourful: true
+
+filekinds:
+  normal: { foreground: "grey" }
+  directory: { foreground: "cyan" }
+  symlink: { foreground: "lightmagenta" }
+  pipe: { foreground: "lightblue" }
+  block_device: { foreground: "red" }
+  char_device: { foreground: "red" }
+  socket: { foreground: "darkgrey" }
+  special: { foreground: "lightmagenta" }
+  executable: { foreground: "magenta" }
+  mount_point: { foreground: "yellow" }
+
+perms:
+  user_read: { foreground: "grey" }
+  user_write: { foreground: "yellow" }
+  user_execute_file: { foreground: "magenta" }
+  user_execute_other: { foreground: "green" }
+  group_read: { foreground: "grey" }
+  group_write: { foreground: "yellow" }
+  group_execute: { foreground: "green" }
+  other_read: { foreground: "grey" }
+  other_write: { foreground: "yellow" }
+  other_execute: { foreground: "green" }
+  special_user_file: { foreground: "lightmagenta" }
+  special_other: { foreground: "lightblue" }
+  attribute: { foreground: "grey" }
+
+size:
+  major: { foreground: "lightmagenta" }
+  minor: { foreground: "magenta" }
+  number_byte: { foreground: "grey" }
+  number_kilo: { foreground: "grey" }
+  number_mega: { foreground: "cyan" }
+  number_giga: { foreground: "lightmagenta" }
+  number_huge: { foreground: "lightmagenta" }
+  unit_byte: { foreground: "grey" }
+  unit_kilo: { foreground: "cyan" }
+  unit_mega: { foreground: "lightmagenta" }
+  unit_giga: { foreground: "lightmagenta" }
+  unit_huge: { foreground: "yellow" }
+
+users:
+  user_you: { foreground: "grey" }
+  user_root: { foreground: "red" }
+  user_other: { foreground: "lightmagenta" }
+  group_yours: { foreground: "grey" }
+  group_other: { foreground: "lightblue" }
+  group_root: { foreground: "red" }
+
+links:
+  normal: { foreground: "lightmagenta" }
+  multi_link_file: { foreground: "yellow" }
+
+git:
+  new: { foreground: "green" }
+  modified: { foreground: "yellow" }
+  deleted: { foreground: "red" }
+  renamed: { foreground: "cyan" }
+  typechange: { foreground: "lightmagenta" }
+  ignored: { foreground: "lightblue" }
+  conflicted: { foreground: "red" }
+
+git_repo:
+  branch_main: { foreground: "grey" }
+  branch_other: { foreground: "lightmagenta" }
+  git_clean: { foreground: "green" }
+  git_dirty: { foreground: "red" }
+
+security_context:
+  colon: { foreground: "lightblue" }
+  user: { foreground: "grey" }
+  role: { foreground: "lightmagenta" }
+  typ: { foreground: "lightblue" }
+  range: { foreground: "lightmagenta" }
+
+file_type:
+  image: { foreground: "yellow" }
+  video: { foreground: "red" }
+  music: { foreground: "green" }
+  lossless: { foreground: "green" }
+  crypto: { foreground: "lightblue" }
+  document: { foreground: "grey" }
+  compressed: { foreground: "lightmagenta" }
+  temp: { foreground: "red" }
+  compiled: { foreground: "cyan" }
+  build: { foreground: "lightblue" }
+  source: { foreground: "cyan" }
+
+punctuation:
+  date: { foreground: "yellow" }
+  inode: { foreground: "grey" }
+  blocks: { foreground: "grey" }
+  header: { foreground: "grey" }
+  octal: { foreground: "green" }
+  flags: { foreground: "lightmagenta" }
+  symlink_path: { foreground: "lightmagenta" }
+  control_char: { foreground: "cyan" }
+  broken_symlink: { foreground: "red" }
+  broken_path_overlay: { foreground: "red" }

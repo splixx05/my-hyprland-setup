@@ -1,0 +1,5 @@
+# output format
+-x --audio-format mp3
+
+# storage folder
+-o "$HOME/myStuff/Music/yt/%(artists)s.%(title)s"

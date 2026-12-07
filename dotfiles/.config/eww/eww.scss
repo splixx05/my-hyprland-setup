@@ -1,0 +1,194 @@
+/** Global *******************************************/
+* {
+	all: unset;
+	font-family: feather;
+	font-family: Roboto-Regular;
+}
+
+/** Windows ***********************************/
+.genwin {
+	background-color: rgba(0, 15, 31, 1);
+	border-radius: 16px;
+	border: 1px solid rgba(120, 152, 199, 0.5);
+	opacity: 0.92;
+}
+
+.btnwin {
+	background-color: rgba(0, 15, 31, 1);
+	border-radius: 36px;
+	border: 1px solid rgba(120, 152, 199, 0.5);
+	opacity: 0.92;
+}
+
+/** System ********************************************/
+.iconcpu,
+.iconmem,
+.iconbat {
+	font-size: 22px;
+	font-weight: normal;
+	margin-right: 15px;
+	margin-left: 5px;
+	color: rgba(92, 174, 255, 1);
+}
+
+.cpu_bar,
+.mem_bar,
+.bat_bar,
+.bright_bar,
+scale trough {
+	all: unset;
+	background-color: rgba(0, 15, 31, 1);
+	border-radius: 16px;
+	min-height: 16px;
+	min-width: 180px;
+}
+
+.cpu_bar,
+.mem_bar,
+.bat_bar,
+.bright_bar,
+scale trough highlight {
+	all: unset;
+	border-radius: 16px;
+	opacity: 0.7;
+}
+
+.cpu_bar scale trough highlight,
+.mem_bar scale trough highlight,
+.bat_bar scale trough highlight,
+.bright_bar scale trough highlight {
+	background-color: rgba(120, 152, 199, 1);
+	opacity: 0.7;
+}
+
+/** Clock ********************************************/
+.time_hour,
+.time_min {
+	color: rgba(92, 174, 255, 1);
+	font-size: 50px;
+	font-weight: bold;
+	opacity: 0.7;
+}
+
+.time_hour {
+	margin-left: 20px;
+}
+
+/** Date ********************************************/
+.date_DAY,
+.date_day,
+.date_month,
+.date_year {
+	color: rgba(120, 152, 199, 1);
+	font-size: 26px;
+	font-weight: bold;
+	opacity: 0.7;
+}
+
+.date_DAY {
+	margin-top: 10px;
+	margin-left: -15px;
+}
+
+/** Power buttons ***************************************/
+.btn_logout,
+.btn_sleep,
+.btn_reboot,
+.btn_logout,
+.btn_poweroff {
+	font-size: 36px;
+	font-weight: bold;
+}
+
+.btn_poweroff {
+	color: rgba(247, 118, 142, 1);
+}
+
+.btn_sleep,
+.btn_reboot,
+.btn_logout {
+	color: rgba(92, 174, 255, 1);
+	margin-right: 2px;
+	opacity: 0.7;
+}
+
+/** Home folders ***************************************/
+
+.hddicon {
+	color: rgba(120, 152, 199, 1);
+	font-size: 48px;
+	font-weight: normal;
+	margin: 25px 20px 15px 30px;
+}
+
+.hdd_label {
+	color: rgba(120, 152, 199, 1);
+	font-size: 36px;
+	font-weight: bold;
+	margin: 0px 10px 0px 10px;
+}
+
+.hddicon,
+.hdd_label {
+	opacity: 0.7;
+}
+
+.fs_sep {
+	color: rgba(0, 15, 31, 1);
+	font-size: 30px;
+	font-weight: bold;
+}
+
+.iconfolder1,
+.iconfolder2,
+.iconfolder3,
+.iconfolder4 {
+	margin: 0px 10px 10px 38px;
+	font-size: 20px;
+	font-weight: bold;
+}
+
+.iconfolder1,
+.iconfolder2,
+.iconfolder3 {
+	margin: 0px 10px 8px 38px;
+	font-size: 20px;
+	font-weight: bold;
+}
+
+.iconfolder4 {
+	margin: 0px 10px 25px 38px;
+}
+
+.label_folder1,
+.label_folder2,
+.label_folder3,
+.label_folder4 {
+	font-family: Roboto-Regular;
+	font-size: 20px;
+	font-weight: bold;
+}
+
+.label_folder1,
+.label_folder2,
+.label_folder3 {
+	margin: 0px 10px 8px 48px;
+}
+
+.label_folder4 {
+	margin: 0px 10px 25px 48px;
+}
+
+.label_folder1,
+.iconfolder1,
+.label_folder2,
+.iconfolder2,
+.label_folder3,
+.iconfolder3,
+.label_folder4,
+.iconfolder4 {
+	color: rgba(92, 174, 255, 1);
+	opacity: 0.7;
+}
+
+/** EOF *************************************************/

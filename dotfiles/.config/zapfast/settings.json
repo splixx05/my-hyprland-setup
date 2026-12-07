@@ -1,0 +1,174 @@
+{
+  "version": 1,
+  "theme": "dark",
+  "font": "system",
+  "interface_language": null,
+  "custom_theme": "Electric-Midnight.json",
+  "custom_theme_cache": {
+    "filename": "Electric-Midnight.json",
+    "palette": {
+      "dark": true,
+      "window": [
+        7,
+        6,
+        14,
+        255
+      ],
+      "panel": [
+        16,
+        19,
+        34,
+        255
+      ],
+      "surface": [
+        16,
+        19,
+        34,
+        255
+      ],
+      "surface_hover": [
+        2,
+        41,
+        69,
+        255
+      ],
+      "surface_active": [
+        2,
+        41,
+        69,
+        255
+      ],
+      "outline": [
+        26,
+        31,
+        43,
+        255
+      ],
+      "text": [
+        171,
+        201,
+        237,
+        255
+      ],
+      "secondary": [
+        120,
+        152,
+        199,
+        255
+      ],
+      "dim": [
+        120,
+        152,
+        199,
+        255
+      ],
+      "accent": [
+        23,
+        147,
+        209,
+        255
+      ],
+      "accent_hover": [
+        70,
+        214,
+        255,
+        255
+      ],
+      "on_accent": [
+        148,
+        124,
+        255,
+        255
+      ],
+      "danger": [
+        247,
+        118,
+        142,
+        255
+      ],
+      "warning": [
+        255,
+        179,
+        112,
+        255
+      ],
+      "overlay": [
+        16,
+        19,
+        34,
+        255
+      ],
+      "shadow": [
+        0,
+        0,
+        0,
+        140
+      ],
+      "chat": [
+        7,
+        6,
+        14,
+        255
+      ],
+      "bubble_in": [
+        24,
+        28,
+        44,
+        255
+      ],
+      "bubble_out": [
+        18,
+        50,
+        76,
+        255
+      ],
+      "link": [
+        23,
+        147,
+        209,
+        255
+      ],
+      "read": [
+        23,
+        147,
+        209,
+        255
+      ]
+    }
+  },
+  "zoom": 1.1,
+  "sidebar_width": 320.0,
+  "search_pane_width": 380.0,
+  "enter_sends": false,
+  "send_read_receipts": true,
+  "send_typing": true,
+  "auto_download": true,
+  "show_wallpaper": true,
+  "wallpaper_color": "theme",
+  "dark_wallpaper_color": "theme",
+  "wallpaper_image": null,
+  "last_chat": "41794027678@s.whatsapp.net",
+  "show_shortcut_hints": false,
+  "recent_emoji": [
+    "😍",
+    "😘"
+  ],
+  "reaction_emoji": [],
+  "giphy_key": "FPNV8Tvmk2nDb07DQo7dTqlUu8gU8n7x",
+  "keep_running_in_background": true,
+  "notifications": true,
+  "message_sound": "system",
+  "mention_sound": "system",
+  "group_sounds": true,
+  "download_folder": null,
+  "proxy": "",
+  "check_for_updates": true,
+  "download_updates_automatically": false,
+  "voice_speed": 1.0,
+  "pause_other_media": true,
+  "save_contacts_to_phone": true,
+  "chat_lock_code_hash": null,
+  "chat_lock_hint_dismissed": false,
+  "app_lock_hash": null,
+  "app_lock_after": "fifteen_minutes"
+}

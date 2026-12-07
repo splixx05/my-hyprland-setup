@@ -1,0 +1,5 @@
+require("res.core.options")
+require("res.core.keymap")
+require("res.core.autocmds")
+require("res.core.usrcmds")
+require("res.core.filetype")

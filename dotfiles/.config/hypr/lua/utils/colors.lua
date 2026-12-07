@@ -1,0 +1,1 @@
+/home/ricky/dotfiles/.config/colorscheme/colors.lua

@@ -1,0 +1,65 @@
+/*
+ * -----------------------------------
+ * ---        WOFI STYLE           ---
+ * -----------------------------------
+ */
+
+#entry {
+  border-radius: 12px;
+  padding: 2px 3px 2px 3px;
+}
+
+#entry:selected {
+  background-color: #000f1f;
+  border: 0.3px solid #00b7eb;
+}
+
+#text {
+  padding: 3px;
+  background-color: transparent;
+  color: #7898c7;
+}
+
+#text:selected {
+  color: #00b7eb;
+}
+
+#window {
+  padding: 2px;
+  background-color: #000f1f;
+  opacity: 1;
+  border: 3px solid rgb(120, 152, 199);
+  border-radius: 12px;
+  font-family: "Roboto, bold";
+  font-size: 16px;
+}
+
+#input {
+  border: 2px solid rgb(120, 152, 199);
+  background-color: transparent;
+  color: #7898c7;
+  padding: 3px 5px 3px 5px;
+  border-radius: 12px;
+}
+
+#inner-box {
+  color: #000f1f;
+  padding: 2px;
+  background-color: transparent;
+}
+
+#outer-box {
+  margin: 15px;
+  background-color: transparent;
+}
+
+#scroll {
+  margin-top: 10px;
+  background-color: transparent;
+  border: none;
+}
+
+#img {
+  background-color: transparent;
+  padding: 5px;
+}

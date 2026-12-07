@@ -1,0 +1,9 @@
+dotfiles/.zsh/plugins/*
+dotfiles/.config/mpd
+dotfiles/.config/gh
+dotfiles/.config/yazi/bookmark
+dotfiles/.config/yazi/package.toml
+dotfiles/.config/yazi/plugins/*
+dotfiles/.config/yazi/flavors/*
+dotfiles/.zsh/archive/
+*.bak

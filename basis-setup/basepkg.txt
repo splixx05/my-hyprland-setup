@@ -1,0 +1,14 @@
+curl
+wget
+git 
+gh
+plymounth
+zsh
+neovim
+eza
+zoxide
+Kitty
+ly
+tmux
+neovim
+gum

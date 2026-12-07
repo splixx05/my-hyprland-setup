@@ -1,0 +1,16 @@
+#
+#-----------------------------------
+#---        WOFI CONFIG          ---
+#-----------------------------------
+#
+prompt=
+allow_images=true
+insensitive=false
+no_actions=true
+key_up=Control_L-p
+key_down=Control_L-n
+location=bottom
+x=-50
+y=-450
+width=550
+height=350

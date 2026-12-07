@@ -1,0 +1,109 @@
+format = """
+  $os$directory$package$git_branch$git_status$fill$nodejs$cmd_duration$time
+  $character"""
+
+right_format = ' '
+add_newline = true
+
+[fill]
+symbol = ' '
+style = 'bold cyan'
+
+[os]
+format = '[$symbol]($os.sympols)'
+style = ''
+disabled = false
+
+[character]
+success_symbol = '[ ](bold #4A6070)'
+error_symbol = '[✕](bold #FF6B6B)'
+
+[directory]
+style = "fg:#00baff"
+format = "[ $path ]($style)(read_only)(read_only_style)"
+truncation_length = 3
+truncation_symbol = ".../"
+read_only = "󰌾 "
+read_only_style = "fg:#FF6B6B"
+home_symbol = "  ~"
+
+[directory.substitutions]
+"Documents" = " 󰈙  "
+"Downloads" = "   "
+"Music" = "   "
+"Pictures" = "   "
+"Desktop" = "   "
+"Movies" = "   "
+
+[git_branch]
+symbol = '[  ](fg:#38ff9c)'
+style = ""
+format = '[[ $symbol $branch ](fg:#7A5CFF)]($style)'
+
+[git_status]
+# style = "bold fg:"
+format = '[($all_status$ahead_behind )]($style)'
+conflicted = '[ =](#FF6B6B)'
+ahead = '[ ⇡${count}](#178FFF)'
+behind = '[ ⇣${count}](#FFAA66)'
+diverged = '[ ⇕${count}](#E178FF)'
+up_to_date = '[ ](#38ff9c)'
+untracked = '[ ?${count}](#FFDF6E)'
+stashed = '[ ${count}](#7A5CFF)'
+modified = '[ !${count}](#00B7EB)'
+staged = '[ +${count}](#38ff9c)'
+renamed = '[ »${count}](#178FFF)'
+deleted = '[ ✘${count}](#FF6B6B)'
+
+[nodejs]
+symbol = ""
+style = "bg:#6DA55F"
+format = '[[ $symbol ($version) ](fg:#7A5CFF)]($style)'
+
+[rust]
+symbol = ""
+style = "bg:#DEA584"
+format = '[[ $symbol ($version) ](fg:#769ff0 bg:#212736)]($style)'
+
+[golang]
+symbol = ""
+style = "bg:#00ADD8"
+format = '[[ $symbol ($version) ](fg:#769ff0 bg:#212736)]($style)'
+
+[php]
+symbol = ""
+style = "bg:#777BB4"
+format = '[[ $symbol ($version) ](fg:#769ff0 bg:#212736)]($style)'
+
+[cmd_duration]
+disabled = false
+min_time = 2_000
+style = "fg:#4A6070"
+format = '[$duration  ]($style)'
+
+[time]
+disabled = false
+time_format = "%R"              # Hour:Minute Format
+style = "fg:#00baff"
+format = '[ $time   ]($style)'
+
+[package]
+symbol = "󰏗 "
+
+[os.symbols]
+Arch = '[ ](#1793D1)'
+CachyOS = '[ ](#1793D1)'
+CentOS = '[ ](#990000)'
+Debian = '[ ](#D70A53)'
+EndeavourOS = '[ ](#6D02A9)'
+Fedora = '[ ](#294172)'
+Gentoo = '[ ](#9101F4)'
+Kali = '[ ](#557C94)'
+Linux = '[ ](#FCD002)'
+Macos = '[ ](#979797)'
+Manjaro = '[ ](#38B03D)'
+Mint = '[ ](#87A87E)'
+NixOS = '[ ](#5277C3)'
+Ubuntu = '[ ](#E95420)'
+Unknown = '[ ](#808080)'
+Void = '[ ](#FF8B00)'

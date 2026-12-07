@@ -1,0 +1,31 @@
+[colors.primary]
+background = "#07060E"
+foreground = "#7898C7"
+
+[colors.cursor]
+text = "#07060E"
+cursor = "#00B7EB"
+
+[colors.selection]
+background = "#283457"
+text = "#00B7EB"
+
+[colors.normal]
+black = "#1A1F2B"   # color0
+red = "#FF4747"     # color1
+green = "#34eb83"   # color2
+yellow = "#DAFF1F"  # color3
+blue = "#5CAEFF"    # color4
+magenta = "#947CFF" # color5
+cyan = "#00B7EB"    # color6
+white = "#7898C7"   # color7
+
+[colors.bright]
+black = "#022945"   # color8
+red = "#f7768e"     # color9
+green = "#7DF2B0"   # color10
+yellow = "#FF7F0F"  # color11
+blue = "#178FFF"    # color12
+magenta = "#E178FF" # color13
+cyan = "#00E5FF"    # color14
+white = "#B4C9FF"   # color15

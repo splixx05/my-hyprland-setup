@@ -1,0 +1,7 @@
+{
+  "diagnostics.globals": ["vim", "mapping",
+        "Snacks",
+        "dapui"],
+  "diagnostics.disable": []
+}
+
