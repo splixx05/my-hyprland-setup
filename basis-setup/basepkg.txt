@@ -2,13 +2,11 @@ curl
 wget
 git 
 gh
-plymounth
 zsh
 neovim
 eza
 zoxide
-Kitty
-ly
+wezterm
 tmux
-neovim
 gum
+stow
